@@ -8,6 +8,48 @@
 
 ---
 
+## 项目预览
+
+> 给 DeepSeek API 使用者看的轻量账本：打开官方用量页，右侧自动出现分析面板，把 Token、费用、缓存命中率和每日趋势整理得更直观。
+
+![DeepSeek API 用量分析助手封面](docs/images/readme/cover.png)
+
+### 它能帮你解决什么
+
+- 看清本月用了多少 Token、花了多少钱、每块钱换来多少 Token。
+- 按日期回看每日费用、Token、缓存命中率和模型明细。
+- 对比 `v4-flash` / `v4-pro` 的费用、Token 和效率。
+- 用趋势图复盘当月 Token 使用量和每日费用变化。
+- 将原始数据保存在插件本地，并支持 JSON / CSV 导出。
+
+![功能介绍](docs/images/readme/features.png)
+
+### 和只看官方页面有什么区别
+
+官方页面适合看基础图表；这个插件更适合复盘成本、追踪历史和做模型对比。
+
+![痛点对比](docs/images/readme/compare.png)
+
+### 数据如何采集
+
+插件会读取页面总量，并在你悬停 Token 图、消费金额图时解析 tooltip，把同一天同模型的数据合并成原始记录。
+
+![数据读取流程](docs/images/readme/data-flow.png)
+
+### 五个页签
+
+总览看整体，每日查细节，模型看成本，趋势看变化，数据页负责备份和追溯。
+
+![五个页签说明](docs/images/readme/tabs.png)
+
+### 安装提示
+
+请在 [Releases](https://github.com/wslxf/deepseek-analytics/releases) 下载 `deepseek-analytics-v3.3.0.zip`，不要下载 GitHub 自动生成的 `Source code`。
+
+![安装说明](docs/images/readme/install.png)
+
+---
+
 ## 1. 核心能力
 
 | 能力 | 当前实现 |
