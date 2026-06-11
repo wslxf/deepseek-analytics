@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "DeepSeek API 用量分析助手",
+  "version": "3.3.0",
+  "description": "为 DeepSeek API 用量页面增强数据分析面板，提供缓存命中率、成本分析、趋势图表等智能分析功能",
+  "author": "DeepSeek Analytics Team",
+  "homepage_url": "https://github.com/deepseek-analytics/extension",
+
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+
+  "host_permissions": [
+    "https://platform.deepseek.com/usage*",
+    "https://platform.deepseek.com/api-usage*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://platform.deepseek.com/usage*",
+        "https://platform.deepseek.com/api-usage*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": ["echarts-bridge.js"],
+      "matches": [
+        "https://platform.deepseek.com/*"
+      ]
+    }
+  ],
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+
+  "action": {
+    "default_title": "DeepSeek API 用量分析助手",
+    "default_popup": "popup/popup.html"
+  }
+}

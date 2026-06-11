@@ -1,0 +1,13 @@
+promo/
+
+.DS_Store
+Thumbs.db
+
+*.log
+*.tmp
+*.bak
+
+node_modules/
+dist/
+build/
+*.zip
