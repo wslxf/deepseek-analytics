@@ -4,7 +4,7 @@
   "version": "3.3.0",
   "description": "为 DeepSeek API 用量页面增强数据分析面板，提供缓存命中率、成本分析、趋势图表等智能分析功能",
   "author": "DeepSeek Analytics Team",
-  "homepage_url": "https://github.com/deepseek-analytics/extension",
+  "homepage_url": "https://github.com/wslxf/deepseek-analytics",
 
   "permissions": [
     "storage",
