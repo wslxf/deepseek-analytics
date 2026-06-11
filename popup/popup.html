@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeepSeek API 用量分析</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup-container">
+    <header class="popup-header">
+      <h1>📊 API 用量分析</h1>
+      <span class="popup-status" id="status-indicator">检测中...</span>
+    </header>
+
+    <div class="popup-metrics" id="popup-metrics">
+      <div class="popup-loading" id="popup-loading">
+        <div class="popup-spinner"></div>
+        <p>正在从页面获取数据...</p>
+      </div>
+      <div class="popup-error" id="popup-error" style="display:none">
+        <p>⚠️ 无法获取数据</p>
+        <p class="popup-hint">请确保您已打开 DeepSeek 用量页面</p>
+        <button id="popup-retry">重试</button>
+      </div>
+      <div class="popup-data" id="popup-data" style="display:none">
+        <div class="popup-summary">
+          <div class="popup-stat">
+            <span class="popup-stat-label">总 Token</span>
+            <span class="popup-stat-value" id="popup-total-tokens">--</span>
+          </div>
+          <div class="popup-stat">
+            <span class="popup-stat-label">总费用</span>
+            <span class="popup-stat-value" id="popup-total-cost">--</span>
+          </div>
+          <div class="popup-stat">
+            <span class="popup-stat-label">缓存命中率</span>
+            <span class="popup-stat-value" id="popup-cache-rate">--</span>
+          </div>
+        </div>
+        <div class="popup-chart" id="popup-chart">
+          <div class="popup-table" id="popup-model-table"></div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="popup-footer">
+      <span>上次更新: <span id="popup-update-time">--</span></span>
+      <span class="popup-version" id="popup-version-badge">v3.0.1</span>
+      <button id="popup-open-page">打开用量页面</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
